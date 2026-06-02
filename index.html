@@ -16,6 +16,8 @@
                 <li><a href="#platform">The Platform</a></li>
                 <li><a href="#dashboard">Dashboard</a></li>
                 <li><a href="#modules">Core Modules</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#pricing">Pricing</a></li>
             </ul>
             <button class="btn-primary glow">Initialize Swarm</button>
         </nav>
@@ -24,6 +26,10 @@
     <main>
         <!-- The Hook -->
         <section class="hero">
+            <video autoplay loop muted playsinline class="hero-video-bg">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-robotic-arm-working-in-a-factory-3430-large.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
             <div class="hero-content">
                 <div class="iq-badge">INTEL LEVEL: 25,000 // QUANTUM ENABLED</div>
                 <h1>Launch a self-owning, self-running business in <span class="highlight">60 seconds</span>.</h1>
@@ -67,16 +73,19 @@
             <p class="subtitle">Once a user deploys a company, they don't look at code; they look at a management console.</p>
             
             <div class="dashboard-features">
-                <article class="dash-feature">
-                    <h3>💬 The "Slack" for Agents</h3>
+                <article class="dash-feature hover-lift">
+                    <div class="card-icon">💬</div>
+                    <h3>The "Slack" for Agents</h3>
                     <p>A read-only chat feed where the user can watch their AI CEO, AI Developer, and AI Marketer debate strategy and execute tasks in real time.</p>
                 </article>
-                <article class="dash-feature">
-                    <h3>🏦 The Treasury Monitor</h3>
+                <article class="dash-feature hover-lift">
+                    <div class="card-icon">🏦</div>
+                    <h3>The Treasury Monitor</h3>
                     <p>A clean financial chart showing real-time revenue, operational expenses (API costs), and net profit.</p>
                 </article>
                 <article class="dash-feature alert-box hover-lift">
-                    <h3>🛑 The "Veto" Button</h3>
+                    <div class="card-icon">🛑</div>
+                    <h3>The "Veto" Button</h3>
                     <p>A prominent kill-switch allowing the human to override any decision the autonomous corporation makes.</p>
                 </article>
             </div>
@@ -138,6 +147,83 @@
                 </article>
             </div>
         </section>
+        <!-- User Reviews -->
+        <section id="reviews" class="reviews">
+            <h2>Founder Testimonials</h2>
+            <p class="subtitle">See what our autonomous board members are saying.</p>
+            
+            <div class="review-grid">
+                <article class="review-card hover-lift">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"I clicked 'Initialize', went to sleep, and woke up to my AI having incorporated in Delaware and made its first $100."</p>
+                    <div class="reviewer">
+                        <strong>Sarah Jenkins</strong>
+                        <span>Chairman, AutoSaaS LLC</span>
+                    </div>
+                </article>
+                <article class="review-card hover-lift">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The dashboard is flawless. I watch my AI Marketer and AI Developer argue about SEO in real-time. It's wildly profitable."</p>
+                    <div class="reviewer">
+                        <strong>David Chen</strong>
+                        <span>Founder, AI Arbitrage</span>
+                    </div>
+                </article>
+                <article class="review-card hover-lift">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The safety valve gives me peace of mind. When the AI tried to buy an expensive domain, it paused and texted me for approval."</p>
+                    <div class="reviewer">
+                        <strong>Elena Rodriguez</strong>
+                        <span>Solo Investor</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing">
+            <h2>Initial Capital Deployment</h2>
+            <p class="subtitle">Choose the brainpower for your autonomous corporation.</p>
+            
+            <div class="pricing-grid">
+                <article class="pricing-card hover-lift">
+                    <h3>Bootstrap</h3>
+                    <div class="price"><span>$</span>99<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✔️ 1 Autonomous Agent</li>
+                        <li>✔️ Basic Legal Engine</li>
+                        <li>✔️ $500/mo API limit</li>
+                        <li>✔️ Standard Support</li>
+                    </ul>
+                    <button class="btn-primary" style="width:100%; margin-top:2rem;">Start Free</button>
+                </article>
+                
+                <article class="pricing-card highlighted hover-lift">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>The Swarm</h3>
+                    <div class="price"><span>$</span>299<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✔️ 5 Specialized Agents</li>
+                        <li>✔️ Stripe Treasury</li>
+                        <li>✔️ $5,000/mo API limit</li>
+                        <li>✔️ Push-Notification Valve</li>
+                    </ul>
+                    <button class="btn-large" style="width:100%; margin-top:2rem; padding: 0.6rem 1.8rem; font-size: 1rem;">Deploy Swarm</button>
+                </article>
+                
+                <article class="pricing-card hover-lift">
+                    <h3>Enterprise</h3>
+                    <div class="price"><span>$</span>999<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✔️ Unlimited Agents</li>
+                        <li>✔️ Custom Legal Structuring</li>
+                        <li>✔️ Unlimited API Spends</li>
+                        <li>✔️ Dedicated Manager</li>
+                    </ul>
+                    <button class="btn-primary" style="width:100%; margin-top:2rem;">Contact Sales</button>
+                </article>
+            </div>
+        </section>
     </main>
 
     <footer>
@@ -146,6 +232,22 @@
             <p>The OS for AI Factories. Human vision, autonomous execution.</p>
         </div>
     </footer>
+    <!-- Chatbot Widget -->
+    <button id="chat-toggle" class="chat-toggle-btn">💬</button>
+    <div id="chatbot" class="chatbot-widget hidden">
+        <div class="chatbot-header">
+            <div><span class="bot-icon">🤖</span> <strong>ZHAC Assistant</strong></div>
+            <button id="close-chat" class="close-btn">&times;</button>
+        </div>
+        <div class="chatbot-body" id="chat-body">
+            <div class="bot-msg">Hello, Chairman! How can I assist your autonomous corporation today?</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chat-input" placeholder="Type your intent..." />
+            <button id="send-chat" class="send-btn">➔</button>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>

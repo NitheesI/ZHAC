@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, observerOptions);
 
     // Apply initial styles to animate elements
-    const animateElements = document.querySelectorAll('.template-card, .dash-feature, .flow-step, .module-item');
+    const animateElements = document.querySelectorAll('.template-card, .dash-feature, .flow-step, .module-item, .review-card, .pricing-card');
     animateElements.forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(30px)';
@@ -66,4 +66,48 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+    });
+
+    // 4. Chatbot Logic
+    const chatToggle = document.getElementById('chat-toggle');
+    const chatbotWidget = document.getElementById('chatbot');
+    const closeChat = document.getElementById('close-chat');
+    const sendChat = document.getElementById('send-chat');
+    const chatInput = document.getElementById('chat-input');
+    const chatBody = document.getElementById('chat-body');
+
+    chatToggle.addEventListener('click', () => {
+        chatbotWidget.classList.remove('hidden');
+    });
+
+    closeChat.addEventListener('click', () => {
+        chatbotWidget.classList.add('hidden');
+    });
+
+    sendChat.addEventListener('click', handleChat);
+    chatInput.addEventListener('keypress', (e) => {
+        if(e.key === 'Enter') handleChat();
+    });
+
+    function handleChat() {
+        const text = chatInput.value.trim();
+        if(!text) return;
+
+        // User message
+        const userDiv = document.createElement('div');
+        userDiv.className = 'user-msg';
+        userDiv.textContent = text;
+        chatBody.appendChild(userDiv);
+        chatInput.value = '';
+        chatBody.scrollTop = chatBody.scrollHeight;
+
+        // Bot reply (mock)
+        setTimeout(() => {
+            const botDiv = document.createElement('div');
+            botDiv.className = 'bot-msg';
+            botDiv.textContent = 'Our agents are currently analyzing your query... Please check your dashboard for updates.';
+            chatBody.appendChild(botDiv);
+            chatBody.scrollTop = chatBody.scrollHeight;
+        }, 800);
+    }
 });
