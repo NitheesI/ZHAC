@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Launch a self-owning, self-running business in 60 seconds with Zero-Human Autonomous Corporation (ZHAC) platform.">
+    <title>ZHAC - Zero-Human Autonomous Corporation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">ZHAC // OS</div>
+            <ul class="nav-links">
+                <li><a href="#platform">The Platform</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#modules">Core Modules</a></li>
+            </ul>
+            <button class="btn-primary glow">Initialize Swarm</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- The Hook -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="iq-badge">INTEL LEVEL: 25,000 // QUANTUM ENABLED</div>
+                <h1>Launch a self-owning, self-running business in <span class="highlight">60 seconds</span>.</h1>
+                <p>You provide the intent; our AI swarm builds the legal entity, writes the code, and generates the revenue.</p>
+                <button class="btn-large glow">Deploy Autonomous Corp</button>
+            </div>
+            
+            <!-- Live Stream Ticker -->
+            <div class="ticker-container">
+                <div class="ticker-content" id="live-ticker">
+                    <!-- JS will populate this -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Template Selector -->
+        <section id="platform" class="templates">
+            <h2>Instant Launch Protocols</h2>
+            <div class="template-grid">
+                <article class="template-card hover-lift">
+                    <div class="card-icon">⚙️</div>
+                    <h3>The Micro-SaaS Engine</h3>
+                    <p>AI builds, updates, and markets simple software tools autonomously.</p>
+                </article>
+                <article class="template-card hover-lift">
+                    <div class="card-icon">📈</div>
+                    <h3>The Arbitrage Trader</h3>
+                    <p>AI scans digital marketplaces to buy low and sell high instantly.</p>
+                </article>
+                <article class="template-card hover-lift">
+                    <div class="card-icon">📰</div>
+                    <h3>The Content Conglomerate</h3>
+                    <p>AI writes, designs, video-edits, and monetizes niche media brands.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Founder Dashboard -->
+        <section id="dashboard" class="dashboard">
+            <h2>The Founder Dashboard</h2>
+            <p class="subtitle">Once a user deploys a company, they don't look at code; they look at a management console.</p>
+            
+            <div class="dashboard-features">
+                <article class="dash-feature">
+                    <h3>💬 The "Slack" for Agents</h3>
+                    <p>A read-only chat feed where the user can watch their AI CEO, AI Developer, and AI Marketer debate strategy and execute tasks in real time.</p>
+                </article>
+                <article class="dash-feature">
+                    <h3>🏦 The Treasury Monitor</h3>
+                    <p>A clean financial chart showing real-time revenue, operational expenses (API costs), and net profit.</p>
+                </article>
+                <article class="dash-feature alert-box hover-lift">
+                    <h3>🛑 The "Veto" Button</h3>
+                    <p>A prominent kill-switch allowing the human to override any decision the autonomous corporation makes.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Core Modules -->
+        <section id="modules" class="modules">
+            <h2>The Backend Architecture</h2>
+            <p class="subtitle">Linking software agents to the physical and legal world.</p>
+            
+            <div class="architecture-diagram">
+                <div class="flow-step user">User Prompt</div>
+                <div class="flow-arrow">➔</div>
+                <div class="flow-step">1. Legal Engine</div>
+                <div class="flow-arrow">➔</div>
+                <div class="flow-step">2. Financial Treasury</div>
+                <div class="flow-arrow">➔</div>
+                <div class="flow-step">3. Multi-Agent Brain</div>
+                <div class="flow-arrow">➔</div>
+                <div class="flow-step">4. Execution Integration</div>
+                <div class="flow-arrow">➔</div>
+                <div class="flow-step safety">5. Human Safety Valve</div>
+            </div>
+
+            <div class="module-details">
+                <article class="module-item">
+                    <h3>1. The Prompt-to-Legal Engine</h3>
+                    <p><strong>What it does:</strong> Programmatically interfaces with state registries (e.g., Wyoming or Delaware) to instantly spin up an LLC.</p>
+                    <p><strong>Tech Stack:</strong> Integrates with legal-infrastructure APIs (like Stripe Atlas or Clerky) to auto-generate operating agreements that state the LLC is algorithmically managed.</p>
+                </article>
+                
+                <article class="module-item">
+                    <h3>2. Autonomous Banking & Treasury</h3>
+                    <p><strong>What it does:</strong> Automatically provisions a corporate bank account and virtual debit cards for the agents.</p>
+                    <p><strong>How it works:</strong> Uses Banking-as-a-Service APIs (Mercury, Unit, Stripe Treasury). If profitable, triggers smart contracts or ACH transfers to pay out dividends to the human investor's wallet.</p>
+                </article>
+
+                <article class="module-item">
+                    <h3>3. The Multi-Agent Orchestration Layer</h3>
+                    <p><strong>What it does:</strong> Coordinates different AI models assigned to specific roles:</p>
+                    <ul style="margin-left: 1.5rem; margin-top: 0.5rem; color: var(--text-primary);">
+                        <li><strong>AI CEO:</strong> Breaks down goals, allocates budget, reviews performance (GPT-4o / Claude 3.5 Sonnet).</li>
+                        <li><strong>AI Developer:</strong> Writes, tests, and deploys code (Devin / GitHub Copilot API).</li>
+                        <li><strong>AI Marketer:</strong> Creates ad campaigns, optimizes SEO (Llama-3 tuned for copy / Midjourney API).</li>
+                        <li><strong>AI Accountant:</strong> Tracks API spend vs revenue (Custom Python agent).</li>
+                    </ul>
+                </article>
+
+                <article class="module-item">
+                    <h3>4. Oracles & Execution Integrations</h3>
+                    <p><strong>What it does:</strong> Provides a secure sandbox environment where the AI can execute actions via APIs.</p>
+                    <p><strong>Key Connections:</strong> GitHub, Vercel/AWS, Stripe, social media APIs (X, LinkedIn, Reddit).</p>
+                </article>
+
+                <article class="module-item alert-box" style="border-left: none;">
+                    <h3>5. The "Human-in-the-Loop" (HITL) Valve</h3>
+                    <p><strong>What it does:</strong> Acts as an automated escrow and compliance checker.</p>
+                    <p><strong>How it works:</strong> Automatically pauses operations for high-budget actions, core legal changes, or legal threats, sending a push notification to the founder for approval or rejection.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">ZHAC // OS</div>
+            <p>The OS for AI Factories. Human vision, autonomous execution.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
